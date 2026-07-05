@@ -1,0 +1,125 @@
+/* ===========================
+TABLETS
+=========================== */
+
+@media(max-width:992px){
+
+.hero{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.hero-image{
+
+order:-1;
+
+}
+
+.hero-image img{
+
+width:350px;
+
+}
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-wrapper{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+/* ===========================
+MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.nav-links{
+
+display:none;
+
+}
+
+.hero-text h1{
+
+font-size:2.8rem;
+
+}
+
+.section-title{
+
+font-size:32px;
+
+}
+
+.projects{
+
+grid-template-columns:1fr;
+
+}
+
+.hero-image img{
+
+width:280px;
+
+}
+
+.container{
+
+width:92%;
+
+}
+
+}
+
+
+/* ===========================
+SMALL PHONES
+=========================== */
+
+@media(max-width:480px){
+
+.hero{
+
+padding-top:100px;
+
+}
+
+.hero-text h1{
+
+font-size:2.2rem;
+
+}
+
+.hero-text h2{
+
+font-size:1.3rem;
+
+}
+
+.btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.project{
+
+margin:auto;
+
+}
+
+}
