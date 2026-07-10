@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="todo_style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📝 My To-Do List</h1>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task..."
+            >
+
+            <input
+                type="datetime-local"
+                id="taskDate"
+            >
+
+            <select id="priority">
+                <option value="high">🔴 High</option>
+                <option value="medium">🟡 Medium</option>
+                <option value="low">🟢 Low</option>
+            </select>
+
+            <button
+                class="add-btn"
+                onclick="addTask()">
+                Add Task
+            </button>
+
+        </div>
+
+        <!-- Search -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search tasks..."
+        >
+
+        <br><br>
+
+        <!-- Task List -->
+        <ul id="taskList">
+
+            <!-- Example Task -->
+
+            <li class="task priority-high">
+
+                <div class="task-info">
+
+                    <span class="task-title">
+                        Complete Java Assignment
+                    </span>
+
+                    <span class="task-date">
+                        📅 15 Jun 2026 | 6:00 PM
+                    </span>
+
+                </div>
+
+                <div class="actions">
+
+                    <button class="complete-btn">
+                        ✓
+                    </button>
+
+                    <button class="edit-btn">
+                        Edit
+                    </button>
+
+                    <button class="delete-btn">
+                        Delete
+                    </button>
+
+                </div>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+   <script src="todo_idx.js"></script>
+
+</body>
+</html>
